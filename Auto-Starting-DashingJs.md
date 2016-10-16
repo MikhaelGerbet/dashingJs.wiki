@@ -54,17 +54,17 @@ And that's all there is! Your DashingJs should now reboot after start, and resta
 With your DashingJs running via PM2, you have some handy tools at hand:
 #### Restarting your DashingJs 
 ````
-pm2 restart mm
+pm2 restart dashing
 ````
 #### Stopping your DashingJs 
 ````
-pm2 stop mm
+pm2 stop dashing
 ````
 #### Show the DashingJs logs
 ````
-pm2 logs mm
+pm2 logs dashing
 ````
 #### Show the DashingJs process information
 ````
-pm2 show mm
+pm2 show dashing
 ````
