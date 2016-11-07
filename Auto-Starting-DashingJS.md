@@ -25,7 +25,7 @@ nano dashingJs.sh
 ````
 Add the following lines:
 ````
-cd ~/dashingJs/installers
+cd ~/dashingJs
 DISPLAY=:0 npm start
 ````
 Save and close, using the commands `CTRL-O` and `CTRL-X`.
