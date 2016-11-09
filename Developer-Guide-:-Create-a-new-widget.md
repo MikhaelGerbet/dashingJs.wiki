@@ -1,3 +1,38 @@
+## Preamble : 
+
+For start, I recommend "forking" the repository to easily deploy dashingJs with wigets on your server. Otherwise, it is also possible to create your repository only with your widget to deploy it manually on your server.
+
+DashingJs is a application developed with angularjs. For create a new widget, 
+it is best to work in "dev mode". The "dev mode" provides more practical tools (gulp, karma, nodejs, jasmin, auto refresh, sass, the builder ...). I also recommend working on an adapted workstation (not the raspberry) to take advantage of the many tools offered by the "dev mode".
+
+To work in "dev mode", it is recommended to use an IDE that supports **Gulp**.
+
+You'll need to configure a php server (apache, nginx ...) with php fpm which will be set to http://localhost:80 is the root folder of dashingJs.
+
+Exemple of nginx configuration : 
+
+**nginx/sites-enabled/default.conf**
+
+    server {
+	listen 80;
+	listen [::]:80;
+
+	root /my/path/of/dashingJs;
+	index index.php;
+
+	location / {
+	    add_header 'Access-Control-Allow-Origin' '*';
+            add_header 'Access-Control-Allow-Credentials' 'true';
+            add_header 'Access-Control-Allow-Methods' 'GET';
+	    try_files $uri $uri/ =404;
+	}
+
+	location ~ \.php$ {
+            include snippets/fastcgi-php.conf;
+            fastcgi_pass unix:/var/run/php5-fpm.sock;
+        }
+    }
+
 ## Step 1 : The widget name
 
 Choose widget name that is not already used. The widget must always have a unique name. 
@@ -27,4 +62,6 @@ These files are automatically loaded if the widget is called.
 
 ## Step 6 : The configurations
 
-## Step 7 : Your widget is Awesome ? Share it !
+## Step 7 : You ready ? Build DashingJS App with Gulp !
+
+## Step 8 : Your widget is Awesome ? Share it !
