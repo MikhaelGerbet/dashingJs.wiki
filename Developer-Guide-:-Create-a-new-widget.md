@@ -3,8 +3,11 @@
 For start, I recommend "forking" the repository to easily deploy dashingJs with wigets on your server. Otherwise, it is also possible to create your repository only with your widget to deploy it manually on your server.
 
 Require : 
+
 [npm](https://www.npmjs.com/) >= **3.10.9**
+
 [nodejs](https://nodejs.org/en/) >= **6.9.1**
+
 [bower](https://bower.io/) >= **1.8.0**
 
 
