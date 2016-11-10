@@ -66,6 +66,7 @@ Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.html
 <div class="dashingJsMgMyAwesomeWidget" ng-controller="dashingJsMgMyAwesomeWidgetCtrl">
     <p>{{message}}</p>
 </div>
+```
 
 ## Step 4 : The controller
 
@@ -75,12 +76,24 @@ Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.js
 'use strict';
 
 angular.module('dashingApp.dashboard').
-controller('dashingJsHelloWorldCtrl', function($scope) {
+controller('dashingJsMgMyAwesomeWidgetCtrl', function($scope) {
     $scope.message = $scope.item.params.message || 'Hello World';
 });
 ```
 
 ## Step 5 : The style
+
+Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.scss
+
+```sass
+.dashingJsMgMyAwesomeWidget{
+  > p {
+    color: #fff;
+    font-size:30px;
+    margin-top: 150px;
+  }
+}
+```
 
 ## Step 6 : The configurations
 
