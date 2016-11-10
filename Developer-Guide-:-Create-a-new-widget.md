@@ -1,6 +1,6 @@
 ## Preamble : 
 
-Require : 
+Required : 
 
  - [npm](https://www.npmjs.com/) >= **3.10.9**
  - [nodejs](https://nodejs.org/en/) >= **6.9.1**
