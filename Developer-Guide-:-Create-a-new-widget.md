@@ -115,4 +115,4 @@ soon...
 
 ## Need help ? 
 
-Contact me, i will be happy to help you realize your widget, so do not hesitate ;)
+I will be happy to help you realize your widget, so do not hesitate... [contact me](https://github.com/MikhaelGerbet) ;)
