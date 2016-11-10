@@ -1,1 +1,1 @@
-DashingJS is realised with ❤️ by [Mikhaël Gerbet](https://github.com/MikhaelGerbet) just for you  
+DashingJS is a Open source project, developed with ❤️ by [Mikhaël Gerbet](https://github.com/MikhaelGerbet) just for you ! 
