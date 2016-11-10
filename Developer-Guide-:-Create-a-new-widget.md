@@ -99,7 +99,36 @@ Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.scss
 
 ## Step 6 : The configurations
 
-soon...
+Add your widget in your config file.
+
+Exemple app/config.js
+
+```json
+
+var config = {
+    //for 1080p
+    lang: 'fr',
+    columns: 5,
+    margins: [8,8],
+    rowHeight: 357.3,
+    colWidth: 382.5,
+    items: [
+        {
+            sizeX: 1,
+            sizeY: 1,
+            row: 0,
+            col: 0,
+            background: '#686377',
+            icon: null,
+            widget: 'mg_myAwesomeWidget',
+            params: {
+                message: 'Slytherin is the best !'
+            }
+        },
+        [...]
+    }
+}
+```
 
 ## Step 7 : Test your widget in live
 
