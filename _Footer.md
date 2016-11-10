@@ -1,1 +1,1 @@
-DashingJS by Mikhaël Gerbet
+DashingJS is realised by [Mikhaël Gerbet](https://github.com/MikhaelGerbet) just for you <3
