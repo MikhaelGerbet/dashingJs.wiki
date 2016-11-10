@@ -103,7 +103,7 @@ Add your widget in your config file.
 
 Exemple app/config.js
 
-```json
+```javascript
 
 var config = {
     //for 1080p
