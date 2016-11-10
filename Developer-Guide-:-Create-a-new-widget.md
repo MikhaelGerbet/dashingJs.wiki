@@ -106,12 +106,7 @@ Exemple app/config.js
 ```javascript
 
 var config = {
-    //for 1080p
-    lang: 'fr',
-    columns: 5,
-    margins: [8,8],
-    rowHeight: 357.3,
-    colWidth: 382.5,
+    [...]
     items: [
         {
             sizeX: 1,
