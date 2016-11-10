@@ -2,10 +2,18 @@
 
 For start, I recommend "forking" the repository to easily deploy dashingJs with wigets on your server. Otherwise, it is also possible to create your repository only with your widget to deploy it manually on your server.
 
+Require : 
+[npm](https://www.npmjs.com/) >= **3.10.9**
+[nodejs](https://nodejs.org/en/) >= **6.9.1**
+[bower](https://bower.io/) >= **1.8.0**
+
+
 DashingJs is a application developed with angularjs. For create a new widget, 
 it is best to work in "dev mode". The "dev mode" provides more practical tools (gulp, karma, nodejs, jasmin, auto refresh, sass, the builder ...). I also recommend working on an adapted workstation (not the raspberry) to take advantage of the many tools offered by the "dev mode".
 
 To work in "dev mode", it is recommended to use an IDE that supports **Gulp**.
+
+Once your fork of dashingJs locally, be sure to run a **npm install** in your dashingJs folder.
 
 You'll need to configure a php server (apache, nginx ...) with php fpm which will be set to http://localhost:80 is the root folder of dashingJs.
 
@@ -127,7 +135,7 @@ var config = {
 
 ## Step 7 : Test your widget in live
 
-soon...
+Run gulp serve. This will launch the compilation of DashingJs, the nodejs development server and open the application in your browser at http://localhost:9001.
 
 ## Step 8 : You ready ? Build DashingJS App with Gulp !
 
