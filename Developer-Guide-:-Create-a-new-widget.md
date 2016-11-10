@@ -13,25 +13,27 @@ Exemple of nginx configuration :
 
 **nginx/sites-enabled/default.conf**
 
-    server {
-	listen 80;
-	listen [::]:80;
+```
+server {
+    listen 80;
+    listen [::]:80;
 
-	root /my/path/of/dashingJs;
-	index index.php;
+    root /my/path/of/dashingJs;
+    index index.php;
 
-	location / {
-	    add_header 'Access-Control-Allow-Origin' '*';
-            add_header 'Access-Control-Allow-Credentials' 'true';
-            add_header 'Access-Control-Allow-Methods' 'GET';
-	    try_files $uri $uri/ =404;
-	}
-
-	location ~ \.php$ {
-            include snippets/fastcgi-php.conf;
-            fastcgi_pass unix:/var/run/php5-fpm.sock;
-        }
+    location / {
+        add_header 'Access-Control-Allow-Origin' '*';
+        add_header 'Access-Control-Allow-Credentials' 'true';
+        add_header 'Access-Control-Allow-Methods' 'GET';
+        try_files $uri $uri/ =404;
     }
+
+    location ~ \.php$ {
+        include snippets/fastcgi-php.conf;
+        fastcgi_pass unix:/var/run/php5-fpm.sock;
+    }
+}
+```
 
 ## Step 1 : The widget name
 
@@ -56,7 +58,27 @@ These files are automatically loaded if the widget is called.
 
 ## Step 3 : The layout
 
+You can put the css class and controller name you want, but I recommend you keep this nomenclature: dashingJs{WidgetName} and dashingJs{WidgetName}Ctrl 
+
+Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.html
+
+```html
+<div class="dashingJsMgMyAwesomeWidget" ng-controller="dashingJsMgMyAwesomeWidgetCtrl">
+    <p>{{message}}</p>
+</div>
+
 ## Step 4 : The controller
+
+Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.js
+
+```javascript
+'use strict';
+
+angular.module('dashingApp.dashboard').
+controller('dashingJsHelloWorldCtrl', function($scope) {
+    $scope.message = $scope.item.params.message || 'Hello World';
+});
+```
 
 ## Step 5 : The style
 
