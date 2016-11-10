@@ -83,6 +83,8 @@ controller('dashingJsMgMyAwesomeWidgetCtrl', function($scope) {
 
 ## Step 5 : The style
 
+The CSS is pre processed with [Sass](http://sass-lang.com/). 
+
 Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.scss
 
 ```sass
@@ -97,6 +99,20 @@ Simple Exemple : app/widgets/mg_myAwesomeWidget/widget.scss
 
 ## Step 6 : The configurations
 
-## Step 7 : You ready ? Build DashingJS App with Gulp !
+soon...
 
-## Step 8 : Your widget is Awesome ? Share it !
+## Step 7 : Test your widget in live
+
+soon...
+
+## Step 8 : You ready ? Build DashingJS App with Gulp !
+
+soon...
+
+## Step 9 : Your widget is Awesome ? Share it !
+
+soon...
+
+## Need help ? 
+
+Contact me, i will be happy to help you realize your widget, so do not hesitate ;)
